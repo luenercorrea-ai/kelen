@@ -1,0 +1,6 @@
+{
+  "name": "Kelen Angel - Órbita do Ser",
+  "description": "Apresentação de posicionamento de marca, manifesto e Comunidade Alquimistas Lúcidas para a cliente Kelen Angel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
